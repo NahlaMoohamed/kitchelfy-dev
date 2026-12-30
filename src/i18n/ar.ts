@@ -1,0 +1,25 @@
+import type { TextKey } from './en.ts'
+
+export const ar: Record<TextKey, string> = {
+  'nav.label': 'القائمة الرئيسية',
+  'nav.home': 'الرئيسية',
+  'nav.pantry': 'المؤن',
+  'nav.account': 'الحساب',
+  'home.morning': 'صباح الخير',
+  'home.afternoon': 'مساء الخير',
+  'home.evening': 'مساء الخير',
+  'home.useSoon': 'استخدمها قريبًا',
+  'home.nothingSoon': 'لا يوجد ما يجب استخدامه قريبًا.',
+  'pantry.title': 'مؤن البيت',
+  'pantry.empty': 'لا توجد مؤن بعد.',
+  'account.title': 'الحساب',
+  'settings.title': 'الإعدادات',
+  'settings.language': 'اللغة',
+  'settings.appearance': 'المظهر',
+  'theme.system': 'حسب الجهاز',
+  'theme.light': 'فاتح',
+  'theme.dark': 'داكن',
+  'status.offline': 'لا يوجد اتصال بالإنترنت.',
+  'status.update': 'يتوفر إصدار جديد.',
+  'status.refresh': 'تحديث',
+}

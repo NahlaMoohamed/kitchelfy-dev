@@ -1,0 +1,25 @@
+export const en = {
+  'nav.label': 'Main',
+  'nav.home': 'Home',
+  'nav.pantry': 'Pantry',
+  'nav.account': 'Account',
+  'home.morning': 'Good morning',
+  'home.afternoon': 'Good afternoon',
+  'home.evening': 'Good evening',
+  'home.useSoon': 'Use soon',
+  'home.nothingSoon': 'Nothing needs using soon.',
+  'pantry.title': 'Your pantry',
+  'pantry.empty': 'Your pantry is empty.',
+  'account.title': 'Account',
+  'settings.title': 'Settings',
+  'settings.language': 'Language',
+  'settings.appearance': 'Appearance',
+  'theme.system': 'Follow device',
+  'theme.light': 'Light',
+  'theme.dark': 'Dark',
+  'status.offline': 'No internet connection.',
+  'status.update': 'A new version is ready.',
+  'status.refresh': 'Refresh',
+}
+
+export type TextKey = keyof typeof en
